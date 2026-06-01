@@ -2,6 +2,7 @@ import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 import { AlwarComponent } from './pages/alwar/alwar.component';
 import { Alwar2Component } from './pages/alwar2/alwar2.component';
+import { RewaComponent } from './pages/rewa/rewa.component';
 
 const routes: Routes = [
   {
@@ -9,6 +10,9 @@ const routes: Routes = [
   },
   {
     path: "alwar2", component: Alwar2Component
+  },
+  {
+    path: "rewa", component: RewaComponent
   }
 ];
 
